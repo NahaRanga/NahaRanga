@@ -20,7 +20,7 @@
 | [**SQL Portfolio**](https://github.com/NahaRanga/sql-portfolio) | Analytical SQL on a banking-style dataset: trends, MoM growth, window functions, cohorts, segmentation. | SQL (SQLite) | — |
 | [**Dashboard Demo**](https://github.com/NahaRanga/dashboard-demo) | Sales activity & acquisition monitoring dashboards rebuilt with synthetic data, plus the Python scripts that generate it. | HTML/JS, Python | [sales](https://panjimuhammad.com/demo/activity-sales/) · [akuisisi](https://panjimuhammad.com/demo/akuisisi/) |
 | [**LPK Azko**](https://github.com/NahaRanga/lpkazko) | Bilingual (ID/JP) website for a job training institute. | PHP, HTML, CSS | [site](https://naharanga.github.io/lpkazko/) |
-| [**Jiewa Studio**](https://github.com/NahaRanga/test1jiewastudio) | Photo studio site with a booking form (undergraduate thesis project). | HTML, CSS, JS | [site](https://naharanga.github.io/test1jiewastudio/) |
+| [**Jiewa Visual Studio**](https://github.com/NahaRanga/jiewa-visual-studio) | Photo studio website + booking system: availability calendar, multi-role admin panel, revenue reports with charts, email/WhatsApp notifications. Variant branch with Midtrans payments & Google login. | PHP, MySQL, Tailwind, Chart.js | [landing page](https://naharanga.github.io/test1jiewastudio/) |
 
 > All demo data is synthetic. No real customer or company data lives in these repos.
 
